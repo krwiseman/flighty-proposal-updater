@@ -1,0 +1,11 @@
+# Ignore everything by default
+*
+
+# Allow directories so we can traverse them
+!*/
+
+# Keep .gitignore itself
+!.gitignore
+
+# Allow src directory and its contents
+!src/**
